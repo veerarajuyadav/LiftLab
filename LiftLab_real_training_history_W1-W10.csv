@@ -1,0 +1,46 @@
+date,week,training_day,exercise_variation,planned_weight_reps,target_rpe,actual_weight_reps,actual_rpe,status,notes
+,W1,Monday,Bench Press,65x5x5,6-7,65x5x5,6-7,COMPLETED,
+,W1,Tuesday,Squat,105x4x5,7,105x4x5,7,COMPLETED,
+,W1,Friday,Paused Bench Press,65x4x5,6-7,65x4x5,6-7,COMPLETED,
+,W1,Saturday,Deadlift,140x5x5,6-7,140x5x5,6-7,COMPLETED,
+,W2,Monday,Bench Press,70x4x6,6-7,70x4x6,6-7,COMPLETED,
+,W2,Tuesday,Squat,110x3x6,7,110x3x6,7,COMPLETED,
+,W2,Friday,Paused Bench Press,70x5x4,7,70x5x4,7,COMPLETED,
+,W2,Saturday,Deadlift,150x4x5,,150x4x5,,COMPLETED,Discomfort reported.
+,W3,Monday,Bench Press,75x5x5,7,75x5x5,7,COMPLETED,
+,W3,Tuesday,Squat,115x5x4,7,115x5x4,7,COMPLETED,
+,W3,Friday,Paused Bench Press,75x4 + 75x3x4,7 / 6,75x4 + 75x3x4,7 / 6,COMPLETED,
+,W3,Saturday,Deadlift,160x4x3,7-8,160x4x3,7-8,COMPLETED,
+,W4,Monday,Bench Press,60x3x5,,60x3x5,,COMPLETED,Deload.
+,W4,Tuesday,Squat,100x3x5,,100x3x5,,COMPLETED,Deload.
+,W4,Friday,Paused Bench Press,,,,,PARTIAL,Paused bench + arms; exact load/sets not preserved.
+,W4,Saturday,Deadlift,120x2x3,,120x2x3,,COMPLETED,Deload.
+,W5,Monday,Bench Press,75x4x4,6-7,75x4x4,6-7,COMPLETED,
+,W5,Monday,DB Press,,,40 kg each hand x5,,COMPLETED,Accessory; exact planned prescription not preserved.
+,W5,Tuesday,Squat,110x4x4,,,,PARTIAL,Planned load known; actual execution not preserved.
+,W5,,Other exercises,,,,,PARTIAL,Exact full session not preserved.
+,W6,Monday,Bench Press,80x3,,80x3,,COMPLETED,Exact full session prescription not preserved.
+,W6,Tuesday,Squat,115x4x3,,115x4x3,,COMPLETED,
+,W6,Saturday,Deadlift,165x3x4,7-8,165x3x4,7-8,COMPLETED,
+,W6,,Other exercises,,,,,PARTIAL,Exact full session not preserved.
+,W7,Monday,Bench Press,80x4x4,7,80x4x4,7,COMPLETED,
+,W7,Tuesday,Squat,115x4x4,,115x4x4,,COMPLETED,
+,W7,Saturday,Deadlift,170x3x4,7-8,170x3x4,7-8,COMPLETED,
+,W7,,Other exercises,,,,,PARTIAL,Exact full session not preserved.
+,W8,Monday,Bench Press,65x3x5,4,65x3x5,4,COMPLETED,Deload-2.
+,W8,Tuesday,Squat,100x3x5,5-6,100x3x5,5-6,COMPLETED,Deload-2.
+,W8,Wednesday,Upper-body hypertrophy,,,,,COMPLETED,"Lat pulldown, chest-supported rows, incline DB, pec fly; exact loads not preserved."
+,W8,Thursday,Cardio + abs,,,,,COMPLETED,Exact duration/load not preserved.
+,W8,Friday,Paused Bench Press,60-65x3x5,,60-65x3x5,,COMPLETED,Deload-2; exact load variation not fully preserved.
+,W8,Friday,Bench Press - extra exposure,,,105x1,8-9,COMPLETED,Extra heavy exposure; 110 kg failed halfway.
+,W8,Saturday,Deadlift,140x1 + 120x5x5,,140x1 + 120x5x5,,COMPLETED,Deload-2.
+2026-11-23,W9,Monday,Bench Press,100x1 -> 85x3x3,7-8,100x1 -> 85x3x3,approx. 7-8,COMPLETED,
+2026-11-24,W9,Tuesday,Squat,125x1 -> 105x3x3,7,125x1 -> 105x3x3 + 140x1,6-7 / 7 / ~7.5,COMPLETED,140x1 was an additional heavy exposure and felt good.
+2026-11-27,W9,Friday,Paused Bench Press,80x3x4,6-7,60x3x4,6,COMPLETED,Actual differs from current plan; preserve actual.
+2026-11-28,W9,Saturday,Deadlift,175x1 -> 150x3x3,7,170x1 -> 150x3x3,6-7 / 7-8,COMPLETED,170 used instead of planned 175; moved well.
+2026-11-30,W10,Monday,Bench Press,105x1 -> 90x3x2,7.5-8,105x1 -> 90x3x2 + 100x1,9-10 / ~8 / ~8,COMPLETED,105 was very hard; extra 100x1 completed after backoffs.
+2026-12-01,W10,Tuesday,Squat,130x1 -> 110x3x2,7-8,130x2 -> 110x3x2 + 100x2x5,7-8 / 7-7.5,COMPLETED,Lower-back discomfort reported; extra 100x2x5 recorded.
+2026-12-02,W10,Wednesday,Upper-body hypertrophy,,,,,PLANNED,Current week in progress; exact session not yet recorded.
+,W10,Thursday,Cardio + core,,,,,PLANNED,Current week in progress.
+,W10,Friday,Paused Bench Press,85x3x3,6-7,,,PLANNED,Current plan.
+,W10,Saturday,Deadlift,180x1 -> 155x3x2,7-8,,,PLANNED,Current plan.
